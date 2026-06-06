@@ -1,0 +1,24 @@
+{
+  "name": "oekuk-exam-quiz",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "한국금융연수원 외국환업무 대면평가 학습 앱 (Vite + React + TS)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2"
+  }
+}
